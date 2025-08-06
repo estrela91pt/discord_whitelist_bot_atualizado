@@ -1,0 +1,9 @@
+{
+  "guildId": "SEU_ID_DO_SERVIDOR",
+  "initialRoleId": "ID_DO_CARGO_INICIAL",
+  "whitelistedRoleId": "ID_DO_CARGO_WHITELIST",
+  "allowedChannelId": "ID_DO_CANAL_WHITELIST",
+  "botToken": "SEU_TOKEN_DO_BOT",
+  "adminPanelPassword": "senha123",
+  "database": "sqlite" 
+}

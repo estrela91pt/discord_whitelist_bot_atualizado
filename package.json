@@ -1,0 +1,17 @@
+{
+  "name": "discord-whitelist-bot",
+  "version": "1.0.0",
+  "description": "Bot de whitelist para servidor RP com painel web",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "panel": "node server.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  }
+}
